@@ -1,1 +1,63 @@
-Paste your copied content here.
+/* Griffin color palette, measured on griffin.com by sitepeel.dev */
+/* Tailwind v4: add to your main CSS file, then use bg-primary, text-on-surface, bg-primary-100 */
+@theme {
+  --color-background: #0C0C0B;
+  --color-on-surface: #959089;
+  --color-on-surface-strong: #FFFFFF;
+  --color-on-surface-variant: #F9F5EF;
+  --color-on-surface-muted: #D4CFC6;
+  --color-surface-container-low: #1A1918;
+  --color-surface-container: #363533;
+  --color-overlay: #FFFFFFCC;
+  --color-outline: #363533;
+  --color-primary: #514E4B;
+  --color-on-primary: #F9F5EF;
+  --color-inverse-surface: #E6E1D9;
+  --color-secondary: #F87171;
+  --color-tertiary: #A78BFA;
+  --color-success: #85EDA5;
+  --color-primary-50: #F7F7F6;
+  --color-primary-100: #EBEBEA;
+  --color-primary-200: #DAD8D7;
+  --color-primary-300: #C2C0BE;
+  --color-primary-400: #A3A09D;
+  --color-primary-500: #8B8884;
+  --color-primary-600: #75716D;
+  --color-primary-700: #625F5B;
+  --color-primary-800: #514E4B;
+  --color-primary-900: #44413F;
+  --color-primary-950: #272625;
+  --color-secondary-50: #FFF4F3;
+  --color-secondary-100: #FFE4E2;
+  --color-secondary-200: #FFCAC7;
+  --color-secondary-300: #FDA6A3;
+  --color-secondary-400: #F87171;
+  --color-secondary-500: #EE3D4A;
+  --color-secondary-600: #D7002F;
+  --color-secondary-700: #B60026;
+  --color-secondary-800: #99001E;
+  --color-secondary-900: #7C121D;
+  --color-secondary-950: #4A0B10;
+  --color-tertiary-50: #F7F5FF;
+  --color-tertiary-100: #ECE8FF;
+  --color-tertiary-200: #DAD2FC;
+  --color-tertiary-300: #C3B5FB;
+  --color-tertiary-400: #A78BFA;
+  --color-tertiary-500: #9268F6;
+  --color-tertiary-600: #7E49E4;
+  --color-tertiary-700: #6C35CB;
+  --color-tertiary-800: #582FA5;
+  --color-tertiary-900: #482E81;
+  --color-tertiary-950: #2A1B4D;
+  --color-success-50: #E7FEEC;
+  --color-success-100: #C3F7D0;
+  --color-success-200: #85EDA5;
+  --color-success-300: #00DF76;
+  --color-success-400: #00BB62;
+  --color-success-500: #00A052;
+  --color-success-600: #008744;
+  --color-success-700: #007239;
+  --color-success-800: #005F2E;
+  --color-success-900: #005026;
+  --color-success-950: #003014;
+}
