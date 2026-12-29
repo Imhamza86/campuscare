@@ -1,1 +1,170 @@
-Paste your copied content here.
+Rebuild "Griffin - The bank you can build on" (www.griffin.com) as a 1:1 copy: the same layout, text, images, colors, fonts and spacing, pixel for pixel, at desktop and phone widths. Source: https://www.griffin.com/?ref=saaspo.com
+
+THE CODE IS THE SOURCE OF TRUTH
+- The files that come with this prompt are the page's own HTML and CSS, read from the live page by Sitepeel. Copy them; don't redesign or "improve" anything.
+- styles.css: use it exactly as it is, as one global stylesheet. Never retype it, convert it to Tailwind or rename its classes: that is where copies stop being exact.
+- layout.html: the page's frame. Each <!-- SECTION NN: sections/NN-name.html --> comment is where that section's file goes, in order.
+- drawings/: 4 large SVG drawings. Each <svg data-sitepeel-file="drawings/…"> in the HTML is a stand-in: put that file's SVG markup in its place, inline (the CSS styles shapes inside it).
+- pictures/: embedded pictures as data: links. src="sitepeel-file:pictures/…" means use that file's contents as the src (or save it as an image file).
+- Keep every element, class name, attribute, inline style and word of text. Images, videos and fonts load from the full links in the code: keep them, or download them into the project and point to the copies.
+- Don't retype big files by hand: copy them with a command, and convert markup with a small script. Retyping is where text, classes and links get lost.
+- In a component framework (React, Next.js, Vue, Svelte): one component per section file, converted with a script (class to className, tabindex to tabIndex and other attributes to their framework names, style strings to objects with custom properties like --x as string keys, HTML entities decoded, void tags self-closed) and nothing else changed; styles.css imported once, globally.
+- Never add wrapper elements around a section or inside the frame: an extra <div> breaks flex and grid layouts. If your framework needs a wrapper to place raw HTML, give it style="display:contents".
+
+NOT IN THE CODE
+- Scripts are not included, so menus, sliders, tabs, carousels, video players and scroll animations are frozen in the state the page showed. Open the source page, see how each one behaves, and add that behaviour with your own small scripts without changing how anything looks at rest.
+- Hover and focus styles, breakpoints, keyframe animations and the rules for open states ([data-open], [aria-expanded] and the like) are already in styles.css: a script only needs to set those attributes.
+- Some text may have been caught mid-animation (letters at opacity 0.001 or moved out of place). Show it in its finished state.
+- Fonts: styles.css loads these 4 font files from the source site's servers, which usually refuse to serve other sites (the text then falls back to another font and wraps differently). Download each file into the project and point its @font-face src to the copy, if the font's license allows it; otherwise use the closest free font:
+  Cambon 300: https://www.griffin.com/fonts/cambon-light.woff2
+  Sohne 200 900: https://www.griffin.com/fonts/sohne-roman.woff2
+  Sohne 200 900 italic: https://www.griffin.com/fonts/sohne-kursiv.woff2
+  Sohne Mono: https://www.griffin.com/fonts/sohne-mono-buch.woff2
+- Canvas and WebGL drawings can't be copied: where the code has a still picture of one, keep it; where a canvas is blank, show a fallback image the code already has next to it, or a screenshot of the source page.
+
+CHECK IT
+- Open the source page and your copy side by side at 1440 px and 390 px wide and compare them section by section. Fix every difference until they match.
+- In the browser's network panel, every font, image and video should load. A font that fails is the usual reason headings wrap differently.
+
+SECTIONS, TOP TO BOTTOM
+- sections/01-part.html (12 KB)
+- sections/02-hero.html: "The bankyou can build on" (6 KB)
+- sections/03-banking-infrastructure-built-to-evolve.html: "Banking infrastructure built to evolve" (3 KB)
+- sections/04-designed-to-help-you-build.html: "Designed to help you build" (16 KB)
+- sections/05-part.html (24 KB)
+- sections/06-our-products.html: "Our products" (10 KB)
+- sections/07-powering-the-future-of-finance.html: "Powering the future of finance" (3 KB)
+- sections/08-start-coding-today.html: "Start coding today" (7 KB)
+- sections/09-built-for-speed.html: "Built for speed" (4 KB)
+- sections/10-footer.html: "Footer" (8 KB)
+
+FILES: download them as one ZIP: https://sitepeel.dev/api/tools/clone-zip?page=https%3A%2F%2Fwww.griffin.com%2F%3Fref%3Dsaaspo.com (285 KB; the link works for a day, so download it now and keep the files in the project). Unzip it, then read layout.html and each section file in order; copy styles.css and drawings/ as files.
+
+DESIGN NOTES MEASURED FROM THE LIVE PAGE (background only; the code above wins)
+
+OVERALL AESTHETIC
+- dark UI on near-black surfaces, gradient backgrounds, glassmorphism (backdrop blur) surfaces, soft layered shadows for depth, CSS grid sections, flexbox layout.
+
+FONTS
+- Font families: Sohne, Sohne Mono, Cambon
+- Body text: 16px / line-height normal, weight 400
+- H1: 72px, weight 300, color #ffffff
+- H2: 14px, weight 400, uppercase, color #959089
+- H3: 18.72px, weight 700, color #f9f5ef
+- Type scale in use: 16px, 14px, 12px, 20px, 18px, 24px, 11px, 32px
+
+COLOR THEME (CSS custom properties)
+The page defines these custom properties — reuse them verbatim:
+
+:root {
+  --shadows-page-layer-small: 0px 0.3px 0.3px #0000000A,0px 0.9px 1.8px #00000008,0px 4px 8px #00000003;
+  --focus-ring-width: 3px;
+  --focus-ring-offset: 2px;
+  --focus-ring-color: #7c7771;
+  --focus-ring-color-secondary: #e6e1d9;
+  --focus-ring-color-error: #eb9091;
+  --focus-ring-color-error-secondary: #fdd8d8;
+  --outlines-focus-ring: 3px solid #7c7771;
+  --outlines-focus-ring-error: 3px solid #eb9091;
+  --outlines-focus-ring-secondary: 3px solid #e6e1d9;
+  --outlines-focus-ring-secondary-error: 3px solid #fdd8d8;
+  --shadows-form-field: 0px 0.3px 0.3px #0000000A,0px 0.9px 1.8px #00000008,0px 4px 8px #00000003;
+  --border-widths-form-field-focus: 1.5px;
+  --slate-1: #fcfcfd;
+  --slate-2: #f9f9fb;
+  --slate-3: #f2f2f5;
+  --slate-4: #ebebef;
+  --slate-5: #e4e4e9;
+  --slate-6: #dddde3;
+  --slate-7: #d3d4db;
+  --slate-8: #b9bbc6;
+  --slate-9: #8b8d98;
+  --slate-10: #7e808a;
+  --slate-11: #60646c;
+  --slate-12: #1c2024;
+  --amber-1: #fefdfb;
+  --amber-2: #fff9ed;
+  --amber-3: #fff3d0;
+  --amber-4: #ffecb7;
+  --amber-5: #ffe0a1;
+  --amber-6: #f5d08c;
+  --amber-7: #e4bb78;
+  --amber-8: #d6a35c;
+  --amber-9: #ffc53d;
+  --amber-10: #ffba19;
+  --amber-11: #915930;
+  --amber-12: #4f3422;
+  --blue-1: #fbfdff;
+  --blue-2: #f5faff;
+  --blue-3: #edf6ff;
+  --blue-4: #e1f0ff;
+  --blue-5: #cee7fe;
+  --blue-6: #b7d9f8;
+  --blue-7: #96c7f2;
+  --blue-8: #5eb0ef;
+  --blue-9: #0091ff;
+  --blue-10: #0880ea;
+  --blue-11: #0b68cb;
+}
+
+- Accent/brand colors: #85eda5, #0000ee, #f87171, #a59066
+- Surface colors: #0c0c0b, #0C0C0BB3, #e6e1d9, #514e4b, #1a1918
+- Text colors: #d4cfc6, #f9f5ef, #959089, #85eda5, #0c0c0b
+
+COMPONENT CSS (measured from the live page — reuse these blocks)
+
+.button-primary {
+  background: #E6E1D9;
+  color: #0C0C0B;
+  border-radius: 9999px;
+  padding: 8px 14px;
+  font-size: 12px;
+  letter-spacing: 0.72px;
+  text-transform: uppercase;
+}
+
+.card {
+  background: #0C0C0B;
+  color: #F9F5EF;
+  border: 1px solid #363533;
+  border-radius: 12px;
+  padding: 24px;
+  font-size: 16px;
+}
+
+- Primary call to action (“CONTACT SALES”): background #E6E1D9, text #0C0C0B, radius 9999px, padding 8px 14px, font 12px/400
+- Links: color #f9f5ef, underline
+
+ASSETS & MEDIA URLS
+Logo: https://www.griffin.com/customers/logos/yonder.svg
+Key images (largest first):
+  https://cms.griffin.com/griffin-assets/Yonder_featured_desktop_2559d79bd4.jpg
+  https://cms.griffin.com/griffin-assets/anna-money-feature-web.jpg
+  https://cms.griffin.com/griffin-assets/Prosper_featured_desktop_6fa6a9228f.jpg
+  https://www.griffin.com/svg/b-corp-certified.svg
+  https://www.griffin.com/customers/logos/transactpay.svg
+  https://www.griffin.com/customers/logos/countingup.svg
+
+SECTION-BY-SECTION BREAKDOWN
+1. Header <header> — background: transparent, buttons: "PRODUCTS", "SOLUTIONS", "PRICING", contains imagery
+2. Hero (first screen) <div> — "The bank you can build on" — supporting text: "Embed bank accounts, payments, and all kinds of financial products quickly via our simple API. Build on regulated infrastructure that's safe, compliant and secure." — background: transparent, grid (2 columns), buttons: "TRY FOR FREE", "CONTACT SALES", "THE BANK THE WORLD NEEDS NEXT", contains imagery
+3. <section> — "TRUSTED BY 80+ COMPANIES" — background: transparent, contains imagery
+4. <section> — "Banking infrastructure built to evolve" — background: transparent, buttons: "Agentic finance."
+5. <section> — "Designed to help you build" — background: transparent, buttons: "Payment platforms", "LEARN MORE", "Wealth and savings apps", contains imagery
+6. <section> — "Our products" — supporting text: "Bank accounts to power any product" — background: transparent, buttons: "Embedded bank accounts", "Savings accounts", "Safeguarding accounts", contains imagery
+7. <section> — "Powering the future of finance" — background: transparent, buttons: "VIEW ALL STORIES", contains imagery
+8. <section> — "Start coding today" — background: transparent, buttons: "TRY FOR FREE", "VIEW OUR DOCS", contains imagery
+9. <section> — "Built for speed" — supporting text: "We're here to get you going quickly. Start building today with no sales calls, time limits or NDAs." — background: transparent, buttons: "Pricing", "Sandbox", "Documentation", contains imagery
+10. <section> — "Build, launch and scale your financial products on one powerful platform." — background: transparent, buttons: "CONTACT SALES", contains imagery
+11. Footer <footer> — "Footer" — supporting text: "Griffin Bank Ltd ("Griffin") is a company registered in England and Wales (No. 10842931). Griffin is authorised by the Prudential Regulation Authority and regulated by the Financial Conduct Authority" — background: transparent, buttons: "Pricing", "Business bank accounts", "Client money", contains imagery
+
+SHAPE, DEPTH & SPACING
+- Corner radii: 12px, 9999px, 4px, 999px, 50%
+- Shadows: #363533 0px 0px 0px 1px inset, #0C0C0B 0px 0px 0px 3px, #514E4B99 0px 0px 0px 4px, #0C0C0B 0px 0px 0px 7px
+- Spacing scale (padding/gaps): 12px, 16px, 8px, 40px, 24px, 4px, 20px, 6px
+- Content max-width: 1400px, 591.358px, 616px
+- Structure: top navigation header, flexbox sections, grid sections, footer
+
+ANIMATION PATTERNS
+- Hover/state transitions are used widely — add smooth 150-300ms transitions on interactive elements.
+- Named keyframe animations defined on the page: slide-up-and-fade, slide-right-and-fade, slide-down-and-fade, slide-left-and-fade, _marquee_6wnyb_10, _slide-down_5ykvf_1, _slide-up_5ykvf_1, _show-overlay_svmz2_1
