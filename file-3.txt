@@ -1,1 +1,18 @@
-Paste your copied content here.
+/* Griffin color palette, measured on griffin.com by sitepeel.dev */
+:root {
+  --color-background: #0C0C0B;
+  --color-on-surface: #959089;
+  --color-on-surface-strong: #FFFFFF;
+  --color-on-surface-variant: #F9F5EF;
+  --color-on-surface-muted: #D4CFC6;
+  --color-surface-container-low: #1A1918;
+  --color-surface-container: #363533;
+  --color-overlay: #FFFFFFCC;
+  --color-outline: #363533;
+  --color-primary: #514E4B;
+  --color-on-primary: #F9F5EF;
+  --color-inverse-surface: #E6E1D9;
+  --color-secondary: #F87171;
+  --color-tertiary: #A78BFA;
+  --color-success: #85EDA5;
+}
