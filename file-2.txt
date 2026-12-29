@@ -1,1 +1,236 @@
-Paste your copied content here.
+---
+version: alpha
+name: Griffin
+description: "Dark monochrome interface measured from griffin.com: Cambon type with Sohne, tonal surfaces and pill-shaped controls."
+colors:
+  background: "#0C0C0B"
+  surface: "#0C0C0B"
+  on-surface: "#959089"
+  on-background: "#959089"
+  on-surface-strong: "#FFFFFF"
+  on-surface-variant: "#F9F5EF"
+  on-surface-muted: "#D4CFC6"
+  surface-container-low: "#1A1918"
+  surface-container: "#363533"
+  overlay: "#FFFFFFCC"
+  outline: "#363533"
+  primary: "#514E4B"
+  on-primary: "#F9F5EF"
+  inverse-surface: "#E6E1D9"
+  secondary: "#F87171"
+  tertiary: "#A78BFA"
+  success: "#85EDA5"
+typography:
+  headline-display:
+    fontFamily: Cambon
+    fontSize: 72px
+    fontWeight: 300
+    lineHeight: 1
+    letterSpacing: -0.02em
+  headline-lg:
+    fontFamily: Cambon
+    fontSize: 40px
+    fontWeight: 300
+    lineHeight: 1.1
+    letterSpacing: -0.05em
+  headline-md:
+    fontFamily: Sohne
+    fontSize: 28px
+    fontWeight: 300
+    lineHeight: 1.2
+  headline-sm:
+    fontFamily: Cambon
+    fontSize: 24px
+    fontWeight: 300
+    lineHeight: 1.33
+    letterSpacing: -0.05em
+  title-lg:
+    fontFamily: Sohne
+    fontSize: 20px
+    fontWeight: 400
+    lineHeight: 1.3
+  body-md:
+    fontFamily: Sohne
+    fontSize: 16px
+    fontWeight: 400
+  body-lg:
+    fontFamily: Sohne
+    fontSize: 19px
+    fontWeight: 700
+  body-sm:
+    fontFamily: Sohne
+    fontSize: 14px
+    fontWeight: 400
+    lineHeight: 1.29
+  caption:
+    fontFamily: Sohne
+    fontSize: 12px
+    fontWeight: 400
+    lineHeight: 1.33
+  code:
+    fontFamily: Sohne Mono
+    fontSize: 12px
+    fontWeight: 400
+    lineHeight: 1.33
+    letterSpacing: 0.06em
+  headline-display-mobile:
+    fontFamily: Cambon
+    fontSize: 32px
+    fontWeight: 300
+    lineHeight: 1
+    letterSpacing: -0.02em
+  headline-sm-mobile:
+    fontFamily: Cambon
+    fontSize: 20px
+    fontWeight: 300
+    lineHeight: 1.4
+    letterSpacing: -0.05em
+rounded:
+  sm: 4px
+  md: 8px
+  full: 9999px
+spacing:
+  xs: 4px
+  sm: 6px
+  md: 16px
+  lg: 20px
+  xl: 40px
+  gutter: 12px
+  margin: 16px
+components:
+  button-primary:
+    backgroundColor: "{colors.primary}"
+    textColor: "{colors.on-primary}"
+    typography: "{typography.caption}"
+    rounded: "{rounded.full}"
+    padding: 0px 16px
+    height: 32px
+  button-secondary:
+    backgroundColor: "{colors.inverse-surface}"
+    textColor: "{colors.background}"
+    typography: "{typography.caption}"
+    rounded: "{rounded.full}"
+    padding: 8px 14px
+    height: 32px
+  button-outline:
+    backgroundColor: "{colors.surface-container-low}"
+    textColor: "{colors.on-surface-variant}"
+    typography: "{typography.caption}"
+    rounded: "{rounded.full}"
+    padding: 8px 14px
+    height: 32px
+  button-ghost:
+    textColor: "{colors.on-surface-variant}"
+    typography: "{typography.caption}"
+    rounded: "{rounded.full}"
+    padding: 0px 16px
+  card:
+    backgroundColor: "{colors.background}"
+    textColor: "{colors.on-surface-muted}"
+    typography: "{typography.body-md}"
+    rounded: "{rounded.sm}"
+    padding: 12px
+  link:
+    textColor: "{colors.on-surface}"
+---
+
+# Griffin Design System
+
+## Overview
+
+Griffin describes itself as: “Welcome to the platform for your next financial product or service. The bank you can build on.” The interface is dark, built on **Charcoal (#0C0C0B)** with **Warm Gray (#959089)** text and almost no color: actions are carried by contrast, not hue.
+
+Type is set in **Cambon** and **Sohne**, with **Sohne Mono** for code. Headlines run large with tight negative tracking; body text is 16px. Depth comes from hairline borders and inset highlights rather than drop shadows. Controls are pill-shaped.
+
+Measured from [griffin.com](https://www.griffin.com/) on December 22, 2026 at 1440×900 and 390×844 from 389 rendered elements. Values are computed styles from the live page, not the original source files.
+
+## Colors
+
+The palette has 15 roles.
+
+- **Charcoal (#0C0C0B):** Page background, seen 10 times. Token `background`, CSS `--colors-fg-emphasis`.
+- **Warm Gray (#959089):** Primary text and headings, seen 71 times. Token `on-surface`, CSS `--colors-stone-600`.
+- **White (#FFFFFF):** Headings and emphasis, seen 9 times. Token `on-surface-strong`.
+- **Warm Snow (#F9F5EF):** Secondary text, seen 43 times. Token `on-surface-variant`, CSS `--colors-cream`.
+- **Warm Silver (#D4CFC6):** Muted text and metadata, seen 17 times. Token `on-surface-muted`, CSS `--colors-border-default-solid`.
+- **Charcoal (#1A1918):** Raised areas one step from the page, seen 1 time. Token `surface-container-low`.
+- **Graphite (#363533):** Cards and panels, seen 4 times. Token `surface-container`.
+- **White 80% (#FFFFFFCC):** Translucent fill for cards and controls, seen 1 time. Token `overlay`.
+- **Graphite (#363533):** Borders and dividers, seen 33 times. Token `outline`.
+- **Warm Slate (#514E4B):** Primary buttons and calls to action, seen 6 times. Token `primary`, CSS `--colors-fg-secondary-solid`.
+- **Warm Snow (#F9F5EF):** Text and icons on primary. Token `on-primary`.
+- **Warm Silver (#E6E1D9):** High-contrast fills, seen 4 times. Token `inverse-surface`.
+- **Light Red (#F87171):** Accent in text, fills and borders, seen 4 times. Token `secondary`.
+- **Light Violet (#A78BFA):** Accent in text, fills and borders, seen 2 times. Token `tertiary`.
+- **Light Green (#85EDA5):** Success and positive states, seen 3 times. Token `success`.
+
+## Typography
+
+**Cambon**, **Sohne** and **Sohne Mono** (monospace) share the interface. Fallback stack: `Cambon, Apple Garamond, Baskerville, Times New Roman`.
+
+- **headline-display:** Cambon 72px at weight 300, line height 1, tracking -0.02em (32px on mobile). Page title (h1).
+- **headline-lg:** Cambon 40px at weight 300, line height 1.1, tracking -0.05em. Section headings (h2).
+- **headline-md:** Sohne 28px at weight 300, line height 1.2. Sub-section headings.
+- **headline-sm:** Cambon 24px at weight 300, line height 1.33, tracking -0.05em (20px on mobile). Card and feature titles.
+- **title-lg:** Sohne 20px at weight 400, line height 1.3. Small titles.
+- **body-md:** Sohne 16px at weight 400. Body text.
+- **body-lg:** Sohne 19px at weight 700. Lead paragraphs.
+- **body-sm:** Sohne 14px at weight 400, line height 1.29. Secondary and small text.
+- **caption:** Sohne 12px at weight 400, line height 1.33. Captions and fine print.
+- **code:** Sohne Mono 12px at weight 400, line height 1.33, tracking 0.06em. Code and technical values.
+
+## Layout
+
+Spacing is mostly on a 4px grid (88% of measured values), with some off-grid steps. Match the measured scale rather than rounding everything.
+
+- **Scale:** xs 4px, sm 6px, md 16px, lg 20px, xl 40px.
+- **Gaps:** 12px is the most common gap in flex and grid layouts.
+- **Page margin:** 16px on each side of full-width sections.
+- **Breakpoints:** 420px, 475px, 640px, 700px, 1100px, 1120px.
+
+## Elevation & Depth
+
+The design avoids drop shadows. Layers are separated by tonal surface steps (#1A1918 → #363533) and hairline rings:
+
+- `rgb(54, 53, 51) 0px 0px 0px 1px inset`
+
+## Shapes
+
+Interactive controls are pill-shaped. Measured radii, most used first:
+
+- **full (9999px):** 60 elements.
+- **md (8px):** 16 elements.
+- **sm (4px):** 12 elements.
+
+## Components
+
+Measured from the rendered page. Token values reference the tokens above.
+
+- **button-primary (“PRODUCTS”):** #514E4B fill, #F9F5EF text, 12px/400, 9999px radius, padding 0px 16px.
+- **button-secondary (“CONTACT SALES”):** #E6E1D9 fill, #0C0C0B text, 12px/400, 9999px radius, padding 8px 14px.
+- **button-outline (“LOG IN”):** #1A1918 fill, #F9F5EF text, 12px/400, 9999px radius, padding 8px 14px.
+- **button-ghost (“PRODUCTS”):** transparent fill, #F9F5EF text, 12px/400, 9999px radius, padding 0px 16px.
+- **card:** #0C0C0B fill, #D4CFC6 text, 16px/400, 4px radius, padding 12px, border 1px solid #363533.
+- **link:** transparent fill, #959089 text, padding 0px.
+
+## Do's and Don'ts
+
+- Do use #0C0C0B for the page and lift surfaces in small steps: #1A1918, #363533.
+- Do keep text in 4 levels: #959089, #FFFFFF, #F9F5EF, #D4CFC6.
+- Do let contrast carry emphasis; primary actions use #514E4B on #0C0C0B.
+- Do set headlines in Cambon with tight tracking (-0.02em).
+- Do reuse the measured spacing steps (6px, 16px, 20px).
+- Do make buttons and chips fully rounded (9999px); most other elements use 8px corners.
+- Don't add drop shadows for depth; use hairline rings and tonal surfaces.
+- Don't introduce new font families beyond Cambon, Sohne and Sohne Mono.
+- Don't add saturated accent colors; the measured palette is almost entirely neutral.
+- Don't make interface transitions slower than 0.5s.
+
+## Motion
+
+Interface transitions are quick: 0.4s, 0.3s, 0.35s, 0.2s.
+
+- **Easing:** `ease-out`, `ease`.
+- **Reduced motion:** the page responds to `prefers-reduced-motion`.
+
+Generated by [Sitepeel](https://sitepeel.dev/design-md/griffin.com/), the free DESIGN.md generator (engine 2026.10.29+9867fba6dd0c).
